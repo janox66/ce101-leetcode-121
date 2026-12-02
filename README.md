@@ -1,6 +1,6 @@
 # CE101 - LeetCode 121: Best Time to Buy and Sell Stock
 
-**Student:** [YOUR NAME] - **ID:** [YOUR STUDENT ID]
+**Student:** Can Ertuğrul - **ID:** 230513061
 **Course:** CE101 Algorithms and Computer Programming I, Fall 2026
 **Problem:** https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
 
